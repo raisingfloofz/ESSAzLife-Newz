@@ -1,1 +1,12 @@
-{"broadcasts":[]}
+{
+  "broadcasts": [
+    {
+      "id": "broadcast-001",
+      "title": "ESSAzLife Newz: Tuesday, December 15, 2026",
+      "description": "Our first Newz Broadcast ever. Discussing changes of ESSAzLife World and ESSAzLess World and announcing the dates for the return of No Bone Stays Buried and the release of our Christmas Movie.",
+      "date": "2026-12-15",
+      "videoId": "ig_Fipoq3pk",
+      "popup": true
+    }
+  ]
+}
